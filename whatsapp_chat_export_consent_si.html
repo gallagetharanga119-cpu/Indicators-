@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WhatsApp Chat Export — අවසරය</title>
+<style>
+:root{color-scheme:light;--green:#128c5a;--ink:#17231d;--muted:#607067;--line:#dce8e0;--bg:#f3f8f4}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);font-family:system-ui,-apple-system,"Noto Sans Sinhala",sans-serif;color:var(--ink);line-height:1.6}
+main{max-width:720px;margin:32px auto;padding:16px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:0 8px 28px #173c2410}
+h1{font-size:1.65rem;line-height:1.3;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 20px}
+.notice{background:#edf8f1;border-left:4px solid var(--green);padding:14px;border-radius:10px;margin:18px 0}
+h2{font-size:1.15rem;margin:24px 0 8px}ol{padding-left:24px}li{margin:8px 0}
+label{display:flex;gap:10px;align-items:flex-start;margin:20px 0;padding:14px;border:1px solid var(--line);border-radius:12px}
+input{margin-top:6px;accent-color:var(--green);width:18px;height:18px}
+button,.btn{display:inline-block;border:0;border-radius:12px;padding:12px 16px;background:var(--green);color:white;font-weight:650;text-decoration:none;cursor:pointer;font-size:1rem}
+button:disabled{opacity:.45;cursor:not-allowed}.secondary{background:#eaf3ed;color:#174b34}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}.small{font-size:.9rem;color:var(--muted)}
+#steps{display:none;margin-top:18px;padding:16px;background:#f7faf8;border:1px solid var(--line);border-radius:12px}
+footer{font-size:.85rem;color:var(--muted);text-align:center;margin:18px 0}
+</style>
+</head>
+<body>
+<main><section class="card">
+<h1>WhatsApp Chat Export</h1>
+<p class="sub">Chat එකක් ඔබේ කැමැත්තෙන් Export කර Share කිරීම සඳහා තොරතුරු සහ පියවර.</p>
+<div class="notice"><strong>ඔබේ පෞද්ගලිකත්වය වැදගත්.</strong><br>
+මෙම පිටුව ඔබේ WhatsApp ගිණුමට සම්බන්ධ නොවේ. ඔබේ messages, contacts හෝ files මෙයින් කියවීම, upload කිරීම හෝ එකතු කිරීම සිදු නොවේ. Export කිරීම ඔබගේම WhatsApp app එක තුළ ඔබ විසින් සිදු කළ යුතුය.</div>
+
+<h2>ඔබ එකඟ වන්නේ කුමකටද?</h2>
+<p>ඔබ තෝරාගත් එක් WhatsApp conversation එකක් Export කර, එහි ගොනුව ඔබ කැමති පුද්ගලයාට යැවීමට පමණි. Export කළ ගොනුවේ පණිවිඩ සහ ඔබ තෝරාගත්තොත් media ගොනුද ඇතුළත් විය හැක.</p>
+<p><strong>ඔබට අවශ්‍ය නැත්නම් ඉදිරියට යාම හෝ ගොනුව යැවීම අවශ්‍ය නැහැ.</strong> Export කිරීමට පෙර chat එකේ අන්තර්ගතය සහ එහි සිටින අනෙක් අයගේ පෞද්ගලිකත්වය සලකා බලන්න.</p>
+
+<label><input id="consent" type="checkbox"><span>මම ඉහත විස්තරය කියවා තේරුම් ගත්තා. මටම අයිති හෝ Share කිරීමට අවසර ඇති Chat එකක් පමණක්, මගේ කැමැත්තෙන් Export කර යැවීමට එකඟ වෙමි.</span></label>
+<button id="show" disabled>Export කරන පියවර පෙන්වන්න</button>
+
+<div id="steps">
+<h2>Android</h2>
+<ol>
+<li>WhatsApp විවෘත කර ඔබ Export කිරීමට කැමති chat එක විවෘත කරන්න.</li>
+<li>ඉහළ දකුණේ ⋮ මෙනුව තෝරන්න.</li>
+<li><strong>More</strong> → <strong>Export chat</strong> තෝරන්න.</li>
+<li><strong>Without media</strong> හෝ <strong>Include media</strong> තෝරන්න.</li>
+<li>Share මෙනුවෙන් ඔබ කැමති ආරක්ෂිත ක්‍රමයකින් ගොනුව යවන්න.</li>
+</ol>
+<h2>iPhone</h2>
+<ol>
+<li>WhatsApp විවෘත කර අදාල chat එකට යන්න.</li>
+<li>ඉහළින් contact හෝ group නම තට්ටු කරන්න.</li>
+<li><strong>Export Chat</strong> තෝරන්න.</li>
+<li><strong>Attach Media</strong> හෝ <strong>Without Media</strong> තෝරන්න.</li>
+<li>Share මෙනුවෙන් ගොනුව ඔබ කැමති පුද්ගලයාට යවන්න.</li>
+</ol>
+<p class="small">WhatsApp version එක අනුව මෙනු නාම හෝ පිහිටීම සුළු වශයෙන් වෙනස් විය හැක.</p>
+<div class="actions">
+<button class="secondary" id="copy">යැවීමට පණිවිඩය Copy කරන්න</button>
+<a class="btn" href="https://faq.whatsapp.com/" target="_blank" rel="noopener">WhatsApp Help බලන්න</a>
+</div>
+<p id="copied" class="small" aria-live="polite"></p>
+</div>
+</section>
+<footer>මෙම පිටුව කිසිදු Chat එකක් ස්වයංක්‍රීයව ලබාගන්නේ නැත.</footer>
+</main>
+<script>
+const consent=document.getElementById('consent');
+const show=document.getElementById('show');
+const steps=document.getElementById('steps');
+consent.addEventListener('change',()=>{show.disabled=!consent.checked;if(!consent.checked)steps.style.display='none';});
+show.addEventListener('click',()=>{if(consent.checked)steps.style.display='block';});
+document.getElementById('copy').addEventListener('click',async()=>{
+ const msg='මම මගේ කැමැත්තෙන් WhatsApp chat එකක් Export කර ඔබට යැවීමට තීරණය කළා. Export කිරීම මගේ WhatsApp app එක තුළ මමම සිදු කර, යැවීමට පෙර ගොනුව පරීක්ෂා කරමි.';
+ try{await navigator.clipboard.writeText(msg);document.getElementById('copied').textContent='පණිවිඩය Copy කළා.';}
+ catch(e){document.getElementById('copied').textContent=msg;}
+});
+</script>
+</body></html>
